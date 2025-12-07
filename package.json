@@ -1,0 +1,31 @@
+{
+  "name": "incident-app",
+  "version": "0.1.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~3.2.3",
+    "@react-navigation/native": "^6.1.17",
+    "@react-navigation/native-stack": "^6.9.9",
+    "expo": "~51.0.0",
+    "expo-linear-gradient": "~13.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.75.3",
+    "react-native-safe-area-context": "^4.10.0",
+    "react-native-screens": "^3.31.1",
+    "react-native-web": "~0.19.10"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.45",
+    "@types/react-native": "0.73.0",
+    "typescript": "5.5.4",
+    "babel-preset-expo": "~11.0.0"
+  }
+}
